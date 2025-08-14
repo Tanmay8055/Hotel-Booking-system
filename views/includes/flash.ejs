@@ -1,0 +1,18 @@
+<% if (success && success.length) { %>  
+    <!--   we need to add succes.length becz sucess is an array, so if only success 
+       condition is given and success is empty then also it woukd retuen some empty array -->
+       <div class="alert alert-success alert-dismissible col-6 offset-3" role="alert">
+           <%=success%>
+           <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+       </div>
+   <% } %>
+
+
+   <% if (error && error.length) { %>  
+    <!--   we need to add succes.length becz sucess is an array, so if only success 
+       condition is given and success is empty then also it woukd retuen some empty array -->
+       <div class="alert alert-danger alert-dismissible col-6 offset-3" role="alert">
+           <%=error%>
+           <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+       </div>
+   <% } %>
